@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SWE202c Exam Analysis Dashboard</title>
+    <style>
+      :root {
+        --fpt-orange: #f27123;
+        --fpt-blue: #1a1d42;
+        --bg-light: #f4f7f6;
+        --card-bg: #ffffff;
+        --text-main: #333;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--bg-light);
+        color: var(--text-main);
+        margin: 0;
+        padding: 20px;
+      }
+
+      header {
+        background: linear-gradient(135deg, var(--fpt-blue), #3a418a);
+        color: white;
+        padding: 2rem;
+        border-radius: 15px;
+        text-align: center;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: var(--card-bg);
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        border-top: 5px solid var(--fpt-orange);
+      }
+
+      h2 {
+        color: var(--fpt-blue);
+        border-bottom: 2px solid #eee;
+        padding-bottom: 10px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+
+      th,
+      td {
+        text-align: left;
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+      }
+
+      th {
+        background-color: #fcfcfc;
+        color: var(--fpt-blue);
+      }
+
+      .difficulty {
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 0.85em;
+        font-weight: bold;
+      }
+
+      .hard {
+        background: #ffebee;
+        color: #c62828;
+      }
+      .medium {
+        background: #fff3e0;
+        color: #ef6c00;
+      }
+      .easy {
+        background: #e8f5e9;
+        color: #2e7d32;
+      }
+
+      .clo-tag {
+        display: inline-block;
+        background: var(--fpt-blue);
+        color: white;
+        padding: 2px 8px;
+        border-radius: 4px;
+        font-size: 0.8em;
+        margin-right: 5px;
+      }
+
+      .summary-box {
+        background: #e3f2fd;
+        border-left: 5px solid #2196f3;
+        padding: 15px;
+        margin-bottom: 25px;
+        border-radius: 0 10px 10px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>SWE202c - Practical Exam Roadmap</h1>
+        <p>Phân tích cấu trúc & Ma trận đề thi Spring 2026</p>
+      </header>
+
+      <div class="summary-box">
+        <strong>Tổng quan chung:</strong> Đề thi tập trung mạnh vào khả năng ứng
+        dụng thực tế (Practicality) và kỹ năng làm việc với Generative AI
+        (GenAI). Thời gian làm bài: 120 phút.
+      </div>
+
+      <div class="card" style="margin-bottom: 30px">
+        <h2>Ma trận chi tiết & Đánh giá độ khó từng câu</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Câu</th>
+              <th>Chủ đề</th>
+              <th>CLO</th>
+              <th>Nội dung trọng tâm</th>
+              <th>Độ khó</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>1</b></td>
+              <td>SDLC Models</td>
+              <td><span class="clo-tag">CLO3</span></td>
+              <td>Lựa chọn & Biện luận Waterfall/Agile/Iterative</td>
+              <td><span class="difficulty medium">Trung bình</span></td>
+            </tr>
+            <tr>
+              <td><b>2</b></td>
+              <td>Use Case Diagram</td>
+              <td><span class="clo-tag">CLO2</span></td>
+              <td>Vẽ sơ đồ, xác định Actor & Use Case</td>
+              <td><span class="difficulty easy">Dễ</span></td>
+            </tr>
+            <tr>
+              <td><b>3</b></td>
+              <td>UC Specification</td>
+              <td><span class="clo-tag">CLO2</span></td>
+              <td>Viết đặc tả chi tiết (Template có sẵn)</td>
+              <td><span class="difficulty medium">Trung bình</span></td>
+            </tr>
+            <tr>
+              <td><b>4</b></td>
+              <td>Non-Functional</td>
+              <td><span class="clo-tag">CLO4</span></td>
+              <td>Phân loại NFRs & Giải quyết xung đột</td>
+              <td><span class="difficulty medium">Trung bình</span></td>
+            </tr>
+            <tr>
+              <td><b>5</b></td>
+              <td>Class Diagram</td>
+              <td><span class="clo-tag">CLO2</span></td>
+              <td>Inheritance, Aggregation, Composition</td>
+              <td><span class="difficulty hard">Khó</span></td>
+            </tr>
+            <tr>
+              <td><b>6</b></td>
+              <td>GenAI in Coding</td>
+              <td><span class="clo-tag">CLO1</span></td>
+              <td>Viết Prompt review code & Fix bugs Java</td>
+              <td><span class="difficulty hard">Khó</span></td>
+            </tr>
+            <tr>
+              <td><b>7</b></td>
+              <td>Software Testing</td>
+              <td><span class="clo-tag">CLO3</span></td>
+              <td>Test Stages & Viết Test Cases (Table)</td>
+              <td><span class="difficulty medium">Trung bình</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Lưu ý quan trọng (Note)</h2>
+          <ul>
+            <li>
+              <b>Câu 5 (Class Diagram):</b> Chú ý phân biệt hình thoi rỗng
+              (Aggregation) và hình thoi đặc (Composition). Đây là chỗ dễ mất
+              điểm nhất.
+            </li>
+            <li>
+              <b>Câu 6 (AI Prompt):</b> Phải bao gồm 4 yếu tố: Context, Goal,
+              Code, Output Format. Thiếu 1 trong 4 sẽ bị trừ điểm nặng.
+            </li>
+            <li>
+              <b>Câu 7 (Testing):</b> Luôn phải có đủ 3 kịch bản: Happy-path,
+              Boundary và Negative.
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Mapping MOOCs</h2>
+          <p><small>Nguồn học liệu từ Coursera:</small></p>
+          <ul>
+            <li><b>MOOC 1:</b> Phục vụ Câu 6 (Prompting)</li>
+            <li><b>MOOC 2:</b> Phục vụ Câu 2, 3, 5 (Modeling)</li>
+            <li><b>MOOC 3:</b> Phục vụ Câu 1, 7 (SDLC & Testing)</li>
+            <li><b>MOOC 4:</b> Phục vụ Câu 4 (Management)</li>
+          </ul>
+        </div>
+      </div>
+
+      <footer style="text-align: center; margin-top: 40px; color: #888">
+        <p>&copy; 2026 FPT University - Student Learning Materials Analysis</p>
+      </footer>
+    </div>
+  </body>
+</html>
